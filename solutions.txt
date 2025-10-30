@@ -1,0 +1,11 @@
++ read csv
++ serialize it into struct
++ group data
++ sort data
++ parse cli options
++ output
+    + file
+    + terminal
+
++ add logging
++ remove debug prints
