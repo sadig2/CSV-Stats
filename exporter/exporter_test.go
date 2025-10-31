@@ -2,7 +2,7 @@ package exporter
 
 import (
 	"bytes"
-	"importer/importer"
+	"stats/importer"
 	"testing"
 )
 

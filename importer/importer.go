@@ -74,7 +74,6 @@ func (ci CustomerImporter) ImportDomainData() ([]DomainData, error) {
 
 		parts := strings.Split(email, "@")
 		if len(parts) != 2 {
-			continue
 			return nil, fmt.Errorf("invalid email on line #%d: %s", lineNum, email)
 		}
 		domain := strings.ToLower(parts[1]) // normalize domain to lowercase
